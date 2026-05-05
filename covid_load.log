@@ -1,0 +1,57 @@
+
+SQL*Loader: Release 10.2.0.1.0 - Production on Tue May 5 09:57:26 2026
+
+Copyright (c) 1982, 2005, Oracle.  All rights reserved.
+
+Control File:   load_covid.ctl
+Data File:      C:\Users\pk962\OneDrive\Documents\COVID19Analysis\data\covid_19_clean_complete.csv
+  Bad File:     covid_19_clean_complete.bad
+  Discard File:  none specified
+ 
+ (Allow all discards)
+
+Number to load: ALL
+Number to skip: 1
+Errors allowed: 50
+Bind array:     64 rows, maximum of 256000 bytes
+Continuation:    none specified
+Path used:      Conventional
+
+Table COVID19, loaded from every logical record.
+Insert option in effect for this table: TRUNCATE
+TRAILING NULLCOLS option in effect
+
+   Column Name                  Position   Len  Term Encl Datatype
+------------------------------ ---------- ----- ---- ---- ---------------------
+PROVINCE                            FIRST     *   ,  O(") CHARACTER            
+COUNTRY                              NEXT     *   ,  O(") CHARACTER            
+LAT                                  NEXT     *   ,  O(") CHARACTER            
+LONG_VAL                             NEXT     *   ,  O(") CHARACTER            
+REPORT_DATE                          NEXT     *   ,  O(") DATE YYYY-MM-DD      
+CONFIRMED                            NEXT     *   ,  O(") CHARACTER            
+DEATHS                               NEXT     *   ,  O(") CHARACTER            
+RECOVERED                            NEXT     *   ,  O(") CHARACTER            
+ACTIVE                               NEXT     *   ,  O(") CHARACTER            
+WHO_REGION                           NEXT     *   ,  O(") CHARACTER            
+
+
+Table COVID19:
+  49068 Rows successfully loaded.
+  0 Rows not loaded due to data errors.
+  0 Rows not loaded because all WHEN clauses were failed.
+  0 Rows not loaded because all fields were null.
+
+
+Space allocated for bind array:                 165120 bytes(64 rows)
+Read   buffer bytes: 1048576
+
+Total logical records skipped:          1
+Total logical records read:         49068
+Total logical records rejected:         0
+Total logical records discarded:        0
+
+Run began on Tue May 05 09:57:26 2026
+Run ended on Tue May 05 09:57:28 2026
+
+Elapsed time was:     00:00:01.57
+CPU time was:         00:00:00.30
